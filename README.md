@@ -1,26 +1,18 @@
-# Chris Santiago
+# Hi, I'm Chris
 
-Aspiring SOC analyst in Orlando, FL, with a background in IT support. I run a home SOC lab and write small Python tools for detection and monitoring.
+I'm in Orlando, FL. I come from IT support and I'm working toward my first SOC analyst job.
 
-## Home SOC lab
+## My home lab
 
-A 6U rack I built to practice blue-team work on real traffic and logs.
+It started as a desktop, a Raspberry Pi and a NAS, and it's now a 6U rack. Wazuh runs on a ThinkCentre as my SIEM, and Suricata handles IDS on the Pi. I use Tailscale to connect to it all. I recently started on Proxmox, so I'm still learning my way around virtualization.
 
-| Role | Setup |
-| --- | --- |
-| SIEM | Wazuh all-in-one on Ubuntu Server (ThinkCentre M920q) |
-| IDS | Suricata on a Raspberry Pi 3B+ |
-| Endpoint monitoring | Wazuh agent on a ThinkPad T480s |
-| Network | Managed switch, with Tailscale subnet routing for remote access |
-| Virtualization | Proxmox VE (currently learning) |
+## Things I've built
 
-## Tools
+All three are plain Python with nothing extra to install.
 
-Written in Python with no third-party dependencies.
-
-- **sshwatch**: watches for SSH brute-force attempts
-- **netwatch**: analyzes network traffic
-- **fiwatch**: checks file integrity
+- **netwatch** looks at network traffic. It was the first security tool I wrote.
+- **sshwatch** watches for SSH brute-force attempts.
+- **fiwatch** checks whether files have been changed.
 
 ## Training
 
@@ -29,13 +21,4 @@ Written in Python with no third-party dependencies.
 - **Completed:** HTB Academy, Intro to Penetration Testing
 - **Ongoing:** HTB Academy and HTB Sherlocks
 
-## Skills
-
-- **Security:** Wazuh, Suricata
-- **Systems:** Ubuntu Server, CachyOS (Arch-based), Docker, Proxmox VE
-- **Networking:** Tailscale, managed switching
-- **Scripting:** Python
-
-## Open to
-
-Entry-level SOC analyst and IT support roles, in the Orlando area or remote.
+I'm looking for entry-level SOC or IT support work, in Orlando or remote.
