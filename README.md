@@ -6,12 +6,12 @@ I'm in Orlando, FL. I come from IT support and I'm working toward my first SOC a
 
 It started as a desktop, a Raspberry Pi and a NAS, and it's now a 6U rack. Wazuh runs on a ThinkCentre as my SIEM, and Suricata handles IDS on the Pi. I use Tailscale to connect to it all. I recently started on Proxmox, so I'm still learning my way around virtualization.
 
-## Things I've built
+## Blue team tools
 
-All three are plain Python with nothing extra to install.
+Three small Python tools I put together with AI help. The code is in [blue-team-tools](https://github.com/Exitxz/blue-team-tools).
 
-- **netwatch** looks at network traffic. It was the first security tool I wrote.
-- **sshwatch** watches for SSH brute-force attempts.
+- **netwatch** summarizes network traffic and flags port scans.
+- **sshwatch** flags SSH brute-force attempts.
 - **fiwatch** checks whether files have been changed.
 
 ## Training
